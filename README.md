@@ -2,9 +2,6 @@
 
 # 🛒 TechStore Database — Consultas SQL, Stored Procedures e Views
 
-![MySQL](https://img.shields.io/badge/MySQL-8.0+-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Stored_Procedures_%26_Views-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge)
 
 Repositório desenvolvido para a atividade prática da disciplina de **Banco de Dados**, utilizando o ecossistema relacional da loja fictícia **TechStore** (`loja_tech`). O projeto contempla a modelagem do banco de dados, resolução de 10 desafios de consultas SQL, implementação de 5 *Stored Procedures* seguindo boas práticas de engenharia de dados e um estudo comparativo com exemplos práticos de *Views*.
 
